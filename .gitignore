@@ -1,0 +1,76 @@
+# === Secrets (jangan pernah di-commit) ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+local.properties
+secrets/
+service-account*.json
+google-services.json
+
+# === OS / editor ===
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.iml
+
+# === Flutter / Dart ===
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# === Android / Gradle ===
+.gradle/
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+captures/
+*.apk
+*.aab
+*.hprof
+
+# === Node / TypeScript ===
+node_modules/
+dist/
+.npm/
+*.tsbuildinfo
+
+# === Python ===
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === Data / model besar / database lokal ===
+*.sqlite
+*.sqlite3
+*.db
+*.mbtiles
+*.pbf
+*.osm
+*.onnx
+*.pt
+*.tflite
+data/raw/
+data/cache/
+
+# === Log & sementara ===
+*.log
+tmp/
+.cache/
